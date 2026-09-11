@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 
 export default function AboutMe() {
   const [typedText, setTypedText] = useState('');
-  const fullText = 'Software Engineer';
+  const fullText = 'Software Developer';
   const [isDeleting, setIsDeleting] = useState(false);
 
   useEffect(() => {
@@ -69,7 +69,7 @@ export default function AboutMe() {
           
           <div className="space-y-4 text-white/80 animate-fade-in-up-delayed-2">
             <p className="text-lg leading-relaxed hover:text-white transition-colors duration-300">
-              <span className="text-blue-400 font-semibold animate-color-shift-blue">Software Engineer</span> with experience building multi-platform applications across <span className="text-purple-400 font-semibold animate-color-shift-purple">Mobile (Flutter, iOS, Android)</span>, <span className="text-cyan-400 font-semibold animate-color-shift-blue">Desktop (.NET/WinForms)</span>, and modern web/backend with <span className="text-pink-400 font-semibold animate-color-shift-pink">Next.js &amp; FastAPI</span>.
+              <span className="text-blue-400 font-semibold animate-color-shift-blue">Software Developer</span> with experience building multi-platform applications across <span className="text-purple-400 font-semibold animate-color-shift-purple">Mobile (Flutter, iOS, Android)</span>, <span className="text-cyan-400 font-semibold animate-color-shift-blue">Desktop (.NET/WinForms)</span>, and modern web/backend with <span className="text-pink-400 font-semibold animate-color-shift-pink">Next.js &amp; FastAPI</span>.
             </p>
             <p className="text-white/70 text-base hover:text-white/90 transition-colors duration-300">
               Collaborative, adaptable, and focused on clean architecture, UI modernization, and system integration.

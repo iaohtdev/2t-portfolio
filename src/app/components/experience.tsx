@@ -15,7 +15,7 @@ interface ExperienceItem {
 const experiences: ExperienceItem[] = [
   {
     id: 1,
-    title: "Software Engineer",
+    title: "Software Developer",
     company: "Concung.com",
     companyDescription: "Leading mother & baby retail chain and e-commerce platform in Vietnam",
     period: "Jul 2024 – Present",
